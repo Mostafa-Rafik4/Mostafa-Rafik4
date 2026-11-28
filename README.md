@@ -12,12 +12,12 @@ Here are some ideas to get you started:
 - 📫 How to reach me: mostafa96rafik@gmail.com
 -->
 
-=
-I started learnign programming though problem solving, it took a while for me to finish that process, within 10 months i have solved multiple questions on diffrent topics, with diffrent levels (Easy-Intermidiate-Hard) questions using c++.
+
+-I started learnign programming though problem solving, it took a while for me to finish that process, within 10 months i have   solved multiple questions on diffrent topics, with diffrent levels (Easy-Intermidiate-Hard) questions using c++.
 By Demceber 15th, i will start learning my backEnd journy with ROUTE MISIR ACADEMY, It will lasts 6 month's. By Midth June, it is expected to be a MERN Stack Developer.
-=
+
 
 
 ## Languages and Tools
+![My Skills](https://skillicons.dev/icons?i=java,html,css,bootstrap,tailwind,cpp,git,js,react,nextjs,mysql,postman)
 
-![My Skills](https://skillicons.dev/icons?i=c++,java,javaScript,,html,css bootstrap,cpp,git,js,react.js,next.js,mysql,postman,)
