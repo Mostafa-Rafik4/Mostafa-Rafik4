@@ -2,7 +2,8 @@
 <h3 align="center">A passionate frontend developer</h3>
 <h6 align="center">This is my new Github Account</h6>
 
-
+[![Profile views](https://komarev.com/ghpvc/?username=Mostafa-Rafik4&label=Profile%20views&color=0e75b6&style=flat)
+](https://komarev.com/ghpvc/?username=Mostafa-Rafik4&label=Profile%20views&color=0e75b6&style=flat)
 
 - 🔭 I’m currently a **FrontEnd Developer using React & NEXT Js framework**
 
